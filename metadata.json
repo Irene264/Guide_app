@@ -1,0 +1,6 @@
+{
+  "name": "NAVIA",
+  "description": "Intelligent Universal Navigation & Environmental Awareness Platform for blind, driver, and pedestrian mobility.",
+  "requestFramePermissions": ["geolocation", "camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
